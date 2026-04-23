@@ -1,0 +1,12 @@
+{
+    "server": {
+        "port": 8000,
+        "document_root": "www/"
+    },
+    "chrome": {
+        "startup_url": "http://127.0.0.1:8000/index.php",
+        "window_title": "GStock - Gestion de Stock",
+        "width": 1280,
+        "height": 800
+    }
+}
